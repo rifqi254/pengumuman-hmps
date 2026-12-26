@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman HMPS Informatika — UIN SMH Banten 2025</title>
+  <meta name="description" content="Cek hasil seleksi wawancara HMPS Informatika UIN SMH Banten 2025 berdasarkan NIM.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-photo"></div>
+    <div class="bg-shade"></div>
+    <div class="orb orb-gold"></div>
+    <div class="orb orb-pink"></div>
+    <div class="grid-lines"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo" role="img" aria-label="Logo HMPS Informatika UIN SMH Banten"></span>
+      <span class="brand-text">
+        <strong>HMPS Informatika</strong>
+        <small>UIN SMH Banten</small>
+      </span>
+    </div>
+    <span class="topbar-badge">Pengumuman&nbsp;2025</span>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow"><span class="dot"></span> Hasil Seleksi Wawancara</p>
+      <h1>Pengumuman<br><span class="grad">HMPS Informatika</span></h1>
+      <p class="subtitle">
+        Masukkan NIM kamu untuk melihat hasil seleksi wawancara
+        kepengurusan HMPS Informatika UIN SMH Banten 2025.
+      </p>
+      <ul class="stats" aria-label="Ringkasan pengumuman">
+        <li><strong>28</strong><span>Peserta lolos</span></li>
+        <li><strong>7</strong><span>Divisi</span></li>
+        <li><strong>2025</strong><span>Periode</span></li>
+      </ul>
+    </section>
+
+    <section class="card" aria-label="Cek hasil seleksi">
+      <form id="checkForm" novalidate>
+        <label for="nimInput">Masukkan NIM Anda</label>
+        <div class="input-row">
+          <input
+            type="text"
+            id="nimInput"
+            inputmode="numeric"
+            autocomplete="off"
+            maxlength="12"
+            placeholder="Contoh: 2417300xx"
+            aria-describedby="nimHint">
+          <button type="submit" id="checkButton">
+            <span>Cek Hasil Seleksi</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p class="hint" id="nimHint">Gunakan NIM yang sama seperti saat mendaftar, lalu tekan Enter atau tombol cek.</p>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="divisions" aria-label="Divisi HMPS Informatika">
+      <h2>Tujuh Divisi, Satu Keluarga</h2>
+      <p>Peserta yang lolos tersebar di divisi-divisi berikut.</p>
+      <ul class="chips">
+          <li class="chip"><span class="chip-name">Internal</span><span class="chip-count">5 orang</span></li>
+          <li class="chip"><span class="chip-name">Eksternal</span><span class="chip-count">5 orang</span></li>
+          <li class="chip"><span class="chip-name">PAO</span><span class="chip-count">3 orang</span></li>
+          <li class="chip"><span class="chip-name">Minat dan Bakat</span><span class="chip-count">4 orang</span></li>
+          <li class="chip"><span class="chip-name">Ekonomi dan Kreatif</span><span class="chip-count">4 orang</span></li>
+          <li class="chip"><span class="chip-name">Pemberdayaan Perempuan</span><span class="chip-count">3 orang</span></li>
+          <li class="chip"><span class="chip-name">Kominfo</span><span class="chip-count">4 orang</span></li>
+      </ul>
+    </section>
+
+    <figure class="photo-card">
+      <div class="photo" role="img" aria-label="Foto bersama HMPS Informatika UIN SMH Banten"></div>
+      <figcaption>
+        <strong>HMPS Informatika</strong>
+        <span>UIN Sultan Maulana Hasanuddin Banten</span>
+      </figcaption>
+    </figure>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-logo" aria-hidden="true"></span>
+    <p>HMPS Informatika UIN SMH Banten &middot; Pengumuman Hasil Seleksi Wawancara 2025</p>
+  </footer>
+
+  <script>
+    // Data hasil seleksi (dipertahankan dari file asli)
+    const results = {
+  "241730026": {
+    "name": "Mohammad Azkal Azkia",
+    "internal": true,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730018": {
+    "name": "Muhfiz Zauzi",
+    "internal": false,
+    "eksternal": true,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730032": {
+    "name": "Naufal Afaf Ekayana",
+    "internal": true,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730077": {
+    "name": "Athalla Rizqy Erlangga",
+    "internal": false,
+    "eksternal": false,
+    "pao": true,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730010": {
+    "name": "Muhammad Alief Rasyidin",
+    "internal": false,
+    "eksternal": true,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730002": {
+    "name": "Allyssa Putri",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": true
+  },
+  "241730014": {
+    "name": "Lucy Amanda",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": true,
+    "kominfo": false
+  },
+  "241730004": {
+    "name": "Raihan Khairul Annas",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": true,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730034": {
+    "name": "Siti Aminah",
+    "internal": false,
+    "eksternal": true,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730006": {
+    "name": "Derisya Febriyanti",
+    "internal": false,
+    "eksternal": true,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730040": {
+    "name": "Humaida Athifah",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": true,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730005": {
+    "name": "Putri Dwi Manggali",
+    "internal": false,
+    "eksternal": true,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730001": {
+    "name": "Adila Muqtashida",
+    "internal": true,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730053": {
+    "name": "Saemah",
+    "internal": true,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730044": {
+    "name": "Sri Asri Napitupulu",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": true,
+    "kominfo": false
+  },
+  "241730079": {
+    "name": "Mochamad Nurul Ayatullah",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": true,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730025": {
+    "name": "Ahmad Fahmirifa Fahrurozi",
+    "internal": false,
+    "eksternal": false,
+    "pao": true,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730094": {
+    "name": "Anggit Ramadhan",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": true,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730028": {
+    "name": "Riska Nurnajmah",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": true,
+    "kominfo": false
+  },
+  "241730084": {
+    "name": "Muhammad Nasywan Amin",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": true,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730035": {
+    "name": "Muhamad Arief Rachmatullah",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": true
+  },
+  "241730092": {
+    "name": "Aab Abdullah",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": true
+  },
+  "241730022": {
+    "name": "Safira Azahra",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": true
+  },
+  "241730090": {
+    "name": "Bahrul Ulumudin",
+    "internal": false,
+    "eksternal": false,
+    "pao": true,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730017": {
+    "name": "Nazwa Althafah Athalia",
+    "internal": true,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730067": {
+    "name": "Rasyadah Wa Syafiq Annawawi",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": true,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730016": {
+    "name": "Achmad Maulana",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": false,
+    "ekonomiKreatif": true,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  },
+  "241730075": {
+    "name": "Muhammad Fazri Al Jaelani",
+    "internal": false,
+    "eksternal": false,
+    "pao": false,
+    "minatBakat": true,
+    "ekonomiKreatif": false,
+    "pemberdayaanPerempuan": false,
+    "kominfo": false
+  }
+};
+
+    const DIVISI = [
+      ["internal", "Internal"],
+      ["eksternal", "Eksternal"],
+      ["pao", "PAO"],
+      ["minatBakat", "Minat dan Bakat"],
+      ["ekonomiKreatif", "Ekonomi dan Kreatif"],
+      ["pemberdayaanPerempuan", "Pemberdayaan Perempuan"],
+      ["kominfo", "Kominfo"]
+    ];
+
+    const form = document.getElementById("checkForm");
+    const input = document.getElementById("nimInput");
+    const resultDiv = document.getElementById("result");
+
+    input.addEventListener("input", () => {
+      input.value = input.value.replace(/[^0-9]/g, "");
+    });
+
+    function confetti() {
+      const colors = ["#f5b301", "#ff4fa3", "#ffffff", "#972e92"];
+      for (let i = 0; i < 42; i++) {
+        const piece = document.createElement("span");
+        piece.className = "confetti";
+        piece.style.left = Math.random() * 100 + "%";
+        piece.style.background = colors[i % colors.length];
+        piece.style.animationDelay = (Math.random() * 0.35) + "s";
+        piece.style.transform = "rotate(" + Math.random() * 360 + "deg)";
+        resultDiv.appendChild(piece);
+        setTimeout(() => piece.remove(), 2600);
+      }
+    }
+
+    function showResult(html, type) {
+      resultDiv.className = "result result-" + type;
+      resultDiv.innerHTML = html;
+      resultDiv.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const nim = input.value.trim();
+
+      if (!nim) {
+        showResult(
+          '<p class="result-title">NIM-nya masih kosong</p>' +
+          '<p class="result-text">Masukkan NIM kamu dulu, baru tekan tombol cek ya.</p>',
+          "warn"
+        );
+        input.focus();
+        return;
+      }
+
+      const person = results[nim];
+      if (person) {
+        const divisiLolos = DIVISI.filter(([key]) => person[key]).map(([, label]) => label);
+        if (divisiLolos.length > 0) {
+          showResult(
+            '<span class="result-icon" aria-hidden="true">&#10003;</span>' +
+            '<p class="result-kicker">Selamat, kamu lolos seleksi wawancara!</p>' +
+            '<p class="result-name">' + person.name + '</p>' +
+            '<p class="result-nim">NIM ' + nim + '</p>' +
+            '<p class="result-text">Kamu diterima sebagai anggota divisi:</p>' +
+            '<p class="result-divisi">' + divisiLolos.join(", ") + '</p>' +
+            '<p class="result-text">Selamat bergabung di keluarga besar HMPS Informatika. Sampai jumpa di agenda berikutnya!</p>',
+            "success"
+          );
+          confetti();
+          return;
+        }
+      }
+
+      showResult(
+        '<span class="result-icon result-icon-fail" aria-hidden="true">!</span>' +
+        '<p class="result-title">Maaf, Anda tidak lolos seleksi wawancara.</p>' +
+        '<p class="result-text">Terima kasih sudah berani mencoba. Tetap semangat, ' +
+        'masih banyak kesempatan lain untuk berkontribusi dan berkembang bersama.</p>' +
+        '<p class="result-text result-small">Sudah yakin NIM-nya benar? Periksa lagi angkanya, lalu coba sekali lagi.</p>',
+        "fail"
+      );
+    });
+  </script>
+</body>
+</html>
