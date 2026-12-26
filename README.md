@@ -3,6 +3,9 @@
 Website pengumuman hasil seleksi wawancara **HMPS Informatika UIN SMH Banten 2025**.
 Pengunjung memasukkan NIM untuk melihat apakah mereka lolos dan di divisi apa.
 
+Foto bersama HMPS (`bahan.jpg`) menjadi background full halaman dan tetap
+terlihat jelas di belakang panel kaca; tidak ada foto terpisah di bawah.
+
 ## Isi repo
 
 - `index.html` — halaman utama beserta data hasil seleksi (28 peserta, 7 divisi)

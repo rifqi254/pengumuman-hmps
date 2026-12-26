@@ -8,13 +8,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bg" aria-hidden="true">
-    <div class="bg-photo"></div>
-    <div class="bg-shade"></div>
-    <div class="orb orb-gold"></div>
-    <div class="orb orb-pink"></div>
-    <div class="grid-lines"></div>
-  </div>
+  <div class="bg" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="brand">
@@ -24,16 +18,17 @@
         <small>UIN SMH Banten</small>
       </span>
     </div>
-    <span class="topbar-badge">Pengumuman&nbsp;2025</span>
+    <span class="topbar-badge">Pengumuman 2025</span>
   </header>
 
-  <main class="page">
+  <main class="layout">
     <section class="hero">
       <p class="eyebrow"><span class="dot"></span> Hasil Seleksi Wawancara</p>
-      <h1>Pengumuman<br><span class="grad">HMPS Informatika</span></h1>
+      <h1>Pengumuman<br><span class="grad">Hasil Seleksi</span><br>HMPS Informatika</h1>
       <p class="subtitle">
-        Masukkan NIM kamu untuk melihat hasil seleksi wawancara
-        kepengurusan HMPS Informatika UIN SMH Banten 2025.
+        Momen yang ditunggu akhirnya tiba. Masukkan NIM kamu dan lihat
+        apakah namamu termasuk yang lolos menjadi bagian dari keluarga
+        besar HMPS Informatika UIN SMH Banten 2025.
       </p>
       <ul class="stats" aria-label="Ringkasan pengumuman">
         <li><strong>28</strong><span>Peserta lolos</span></li>
@@ -43,54 +38,48 @@
     </section>
 
     <section class="card" aria-label="Cek hasil seleksi">
+      <div class="card-head">
+        <span class="card-logo" aria-hidden="true"></span>
+        <div>
+          <h2>Cek Hasilmu</h2>
+          <p>Satu NIM, satu jawaban.</p>
+        </div>
+      </div>
       <form id="checkForm" novalidate>
         <label for="nimInput">Masukkan NIM Anda</label>
-        <div class="input-row">
-          <input
-            type="text"
-            id="nimInput"
-            inputmode="numeric"
-            autocomplete="off"
-            maxlength="12"
-            placeholder="Contoh: 2417300xx"
-            aria-describedby="nimHint">
-          <button type="submit" id="checkButton">
-            <span>Cek Hasil Seleksi</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-        </div>
+        <input
+          type="text"
+          id="nimInput"
+          inputmode="numeric"
+          autocomplete="off"
+          maxlength="12"
+          placeholder="Contoh: 2417300xx"
+          aria-describedby="nimHint">
+        <button type="submit" id="checkButton">
+          <span>Cek Hasil Seleksi</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
         <p class="hint" id="nimHint">Gunakan NIM yang sama seperti saat mendaftar, lalu tekan Enter atau tombol cek.</p>
       </form>
-
       <div id="result" class="result hidden" aria-live="polite"></div>
     </section>
-
-    <section class="divisions" aria-label="Divisi HMPS Informatika">
-      <h2>Tujuh Divisi, Satu Keluarga</h2>
-      <p>Peserta yang lolos tersebar di divisi-divisi berikut.</p>
-      <ul class="chips">
-          <li class="chip"><span class="chip-name">Internal</span><span class="chip-count">5 orang</span></li>
-          <li class="chip"><span class="chip-name">Eksternal</span><span class="chip-count">5 orang</span></li>
-          <li class="chip"><span class="chip-name">PAO</span><span class="chip-count">3 orang</span></li>
-          <li class="chip"><span class="chip-name">Minat dan Bakat</span><span class="chip-count">4 orang</span></li>
-          <li class="chip"><span class="chip-name">Ekonomi dan Kreatif</span><span class="chip-count">4 orang</span></li>
-          <li class="chip"><span class="chip-name">Pemberdayaan Perempuan</span><span class="chip-count">3 orang</span></li>
-          <li class="chip"><span class="chip-name">Kominfo</span><span class="chip-count">4 orang</span></li>
-      </ul>
-    </section>
-
-    <figure class="photo-card">
-      <div class="photo" role="img" aria-label="Foto bersama HMPS Informatika UIN SMH Banten"></div>
-      <figcaption>
-        <strong>HMPS Informatika</strong>
-        <span>UIN Sultan Maulana Hasanuddin Banten</span>
-      </figcaption>
-    </figure>
   </main>
 
+  <section class="divisions" aria-label="Divisi HMPS Informatika">
+    <p class="divisions-label">Tujuh divisi, satu keluarga</p>
+    <ul class="chips">
+        <li class="chip"><span>Internal</span><strong>5</strong></li>
+        <li class="chip"><span>Eksternal</span><strong>5</strong></li>
+        <li class="chip"><span>PAO</span><strong>3</strong></li>
+        <li class="chip"><span>Minat dan Bakat</span><strong>4</strong></li>
+        <li class="chip"><span>Ekonomi dan Kreatif</span><strong>4</strong></li>
+        <li class="chip"><span>Pemberdayaan Perempuan</span><strong>3</strong></li>
+        <li class="chip"><span>Kominfo</span><strong>4</strong></li>
+    </ul>
+  </section>
+
   <footer class="footer">
-    <span class="footer-logo" aria-hidden="true"></span>
-    <p>HMPS Informatika UIN SMH Banten &middot; Pengumuman Hasil Seleksi Wawancara 2025</p>
+    <p>HMPS Informatika UIN Sultan Maulana Hasanuddin Banten &middot; 2025</p>
   </footer>
 
   <script>
@@ -397,14 +386,13 @@
     });
 
     function confetti() {
-      const colors = ["#f5b301", "#ff4fa3", "#ffffff", "#972e92"];
+      const colors = ["#f5b301", "#ff4fa3", "#972e92", "#1d7a4f"];
       for (let i = 0; i < 42; i++) {
         const piece = document.createElement("span");
         piece.className = "confetti";
         piece.style.left = Math.random() * 100 + "%";
         piece.style.background = colors[i % colors.length];
         piece.style.animationDelay = (Math.random() * 0.35) + "s";
-        piece.style.transform = "rotate(" + Math.random() * 360 + "deg)";
         resultDiv.appendChild(piece);
         setTimeout(() => piece.remove(), 2600);
       }
